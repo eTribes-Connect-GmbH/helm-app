@@ -3,6 +3,18 @@ entries:
   app:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-02T07:59:26.479952289Z"
+    description: A Helm chart for Kubernetes
+    digest: 73fcfb2e0d2c7ea3a28851e653c793b199a3e26bba6c69d6fefd5bd5b1899314
+    maintainers:
+    - name: msamec
+    name: app
+    type: application
+    urls:
+    - https://github.com/eTribes-Connect-GmbH/helm-app/releases/download/app-0.8.0/app-0.8.0.tgz
+    version: 0.8.0
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-20T11:44:50.372259799Z"
     description: A Helm chart for Kubernetes
     digest: 9a0681640ec560455c53ee90b21b8221e3b1fdd73e8435748b1702a75191cd20
@@ -427,4 +439,4 @@ entries:
     urls:
     - https://github.com/eTribes-Connect-GmbH/helm-app/releases/download/app-0.1.0/app-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-20T11:44:50.37282493Z"
+generated: "2026-12-02T07:59:26.48036607Z"
