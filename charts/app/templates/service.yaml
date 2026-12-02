@@ -11,10 +11,5 @@ spec:
       targetPort: http
       protocol: TCP
       name: http
-    {{- if and (.Values.useVersionSidecar) (.Values.ingress.enabled) }}
-    - name: version
-      port: 8081
-      targetPort: 8081
-    {{- end }}
   selector:
     {{- include "app.selectorLabels" . | nindent 4 }}
