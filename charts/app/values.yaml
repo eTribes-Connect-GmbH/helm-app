@@ -69,6 +69,13 @@ affinity: {}
 # Grace period (seconds) for pod shutdown. Unset uses the Kubernetes default (30).
 # terminationGracePeriodSeconds: 30
 
+# Lifecycle hooks of the app container. A short preStop sleep keeps the pod serving until the
+# ingress controller has dropped its endpoint, so a rollout or node drain causes no 502s.
+# lifecycle:
+#   preStop:
+#     sleep:
+#       seconds: 10
+
 externalSecrets:
   enabled: false
   secretStoreName: "secret-store"
