@@ -75,4 +75,4 @@ jobs:
           echo "CronJob: $CJ"
           kubectl -n "$NS" create job --from=cronjob/$CJ smoke
           kubectl -n "$NS" wait job/smoke --for=condition=complete --timeout=180s
-          kubectl -n "$NS" logs job/smoke
+          kubectl -n "$NS" logs job/smoke | tee /dev/stderr | grep -qx e2e-ok

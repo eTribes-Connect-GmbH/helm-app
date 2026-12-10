@@ -32,6 +32,10 @@ cronJobs:
     schedule: "0 * * * *"
     restartPolicy: "Never"
     imagePullPolicy: "IfNotPresent"
+    # The smoke test reads the job's logs after it finished. With the chart default of 0, the
+    # CronJob controller deletes the finished job (it owns jobs created with --from=cronjob)
+    # before kubectl logs can find it.
+    successfulJobsHistoryLimit: 1
     command: ["/bin/sh", "-c", "echo e2e-ok"]
     resources:
       limits:
